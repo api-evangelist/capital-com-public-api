@@ -103,7 +103,19 @@ Individual events and webhooks the provider emits.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Capital Com Public Api Agentic Access](https://apis.io/agentic-access/capital-com-public-api/capital-com-public-api-agentic-access/)
+- [Capital.com Public API Agentic Access](https://apis.io/agentic-access/capital-com-public-api/capital-com-public-api-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GenericObject](https://apis.io/schemas/capital-com-public-api/capital-com-public-api-generic-object/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Capital Com Public Api Context](https://apis.io/jsonld/capital-com-public-api/capital-com-public-api-context/)
 
 #### Collections (8)
 
@@ -118,37 +130,38 @@ Postman and Open Collection request collections.
 - [Capital.com REST Accounts Session API](https://apis.io/collections/capital-com-public-api/open-capital-com-public-api-session-api/)
 - [Capital.com REST Accounts Working Orders API](https://apis.io/collections/capital-com-public-api/open-capital-com-public-api-working-orders-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Capital.com Public API — asyncapi rules](https://apis.io/rules/capital-com-public-api/capital-com-public-api-asyncapi-spectral-rules/)
+- [Capital.com Public API API Rules](https://apis.io/rules/capital-com-public-api/capital-com-public-api-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Capital Com Public Api Authentication](https://apis.io/security/capital-com-public-api/capital-com-public-api-authentication/)
-- [Capital Com Public Api Domain Security](https://apis.io/security/capital-com-public-api/capital-com-public-api-domain-security/)
-- [Capital Com Public Api Vulnerability Disclosure](https://apis.io/security/capital-com-public-api/capital-com-public-api-vulnerability-disclosure/)
+- [Capital.com Public API Authentication](https://apis.io/security/capital-com-public-api/capital-com-public-api-authentication/)
+- [Capital.com Public API Domain Security](https://apis.io/security/capital-com-public-api/capital-com-public-api-domain-security/)
+- [Capital.com Public API Vulnerability Disclosure](https://apis.io/security/capital-com-public-api/capital-com-public-api-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Capital Com Public Api Plans Pricing](https://apis.io/plans/capital-com-public-api/capital-com-public-api-plans-pricing/)
+- [Capital.com Public API Plans Pricing](https://apis.io/plans/capital-com-public-api/capital-com-public-api-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Capital Com Public Api Rate Limits](https://apis.io/rate-limits/capital-com-public-api/capital-com-public-api-rate-limits/)
+- [Capital.com Public API Rate Limits](https://apis.io/rate-limits/capital-com-public-api/capital-com-public-api-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Capital Com Public Api Finops](https://apis.io/finops/capital-com-public-api/capital-com-public-api-finops/)
+- [Capital.com Public API Finops](https://apis.io/finops/capital-com-public-api/capital-com-public-api-finops/)
 
 ## Where to find this API
 
@@ -156,26 +169,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://capital.com/)
 - [Documentation](https://open-api.capital.com)
+- [Pricing](https://capital.com/ar-ae/ways-to-trade/pricing)
+- [Sign up](https://capital.com/ar-ae/partnerships/affiliate-programme/signup)
 - [Support](https://capital.com/help)
 - [Blog](https://capital.com/news-and-analysis)
+- [Security](https://app.intigriti.com/programs/capitalcom/capitalcom/detail)
 - [Terms of service](https://capital.com/terms-and-conditions)
 - [Privacy policy](https://capital.com/privacy-policy)
 - [GitHub](https://github.com/capital-com-sv)
 
 ## API Evangelist rating
 
-**Kin Score 29.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 58.3 |
+| Contract quality | 62.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,10 +201,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -198,6 +214,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.2** — Securities & Market Data
 
